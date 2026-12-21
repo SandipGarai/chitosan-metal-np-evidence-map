@@ -1,0 +1,13 @@
+metal,group,observed,expected,adj_resid,q_BH
+Ag,Fungi,37,40.93,-1.39,0.7161
+Ag,Bacteria,8,7.22,0.4,0.7724
+Ag,Oomycetes/other,16,12.84,1.28,0.7161
+Cu,Fungi,34,31.54,0.92,0.7161
+Cu,Bacteria,6,5.57,0.24,0.8136
+Cu,Oomycetes/other,7,9.89,-1.25,0.7161
+Zn,Fungi,14,14.76,-0.37,0.7724
+Zn,Bacteria,2,2.61,-0.43,0.7724
+Zn,Oomycetes/other,6,4.63,0.77,0.7526
+Other,Fungi,17,14.76,1.1,0.7161
+Other,Bacteria,2,2.61,-0.43,0.7724
+Other,Oomycetes/other,3,4.63,-0.92,0.7161

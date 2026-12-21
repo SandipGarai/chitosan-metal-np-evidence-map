@@ -1,0 +1,41 @@
+item_no,rec_id,Q1 Relevant?,Q2 Main metal,Q3 Second metal,Q4 Pathogen group,Q5 Pathogen name(s),Q6 Crop(s),Q7 Highest test level,Q8 How was it made?,Q9 Direct action on pathogen described?,Q10 Plant defence response described?,Q11 Growth or yield benefit?,Q12 Safety/toxicity tested?
+1,M00378,Yes,Silver,,Viruses,Potato virus Y,Potato,Not clear,Not stated,No,Yes,Yes,No
+2,M00003,Yes,Copper,,More than one group,Rhizoctonia solani and Pythium aphanidermatum,"chilli,cowpea,tomato",In vitro only,Not stated,Yes,No,Yes,Yes
+3,M00001,Yes,Copper,Zinc,Fungi,Fusarium oxysporum f. sp. ciceri,Chickpea,Greenhouse/pot,Not stated,Yes,No,Yes,No
+4,M00013,Yes,Copper,,Fungi,Sclerotium rolfsii and Rhizoctonia solani ,No,In vitro only,Chemical,Yes,No,No,No
+5,M02536,No,,,,,,,,,,,
+6,M01240,Yes,Copper,,Fungi,Rhizopus stolonifer,No,In vitro only,Chemical,Yes,No,No,No
+7,M01027,No,,,,,,,,,,,
+8,M00362,Yes,Silver,Copper,More than one group,Pseudomonas solanacearum and Neoscytalidium dimidiatum,No,In vitro only,Chemical,Yes,No,No,No
+9,M01267,Yes,Silver,,More than one group,"Agrobacterium tumefaciens,Meloidogyne incognita",Guava,In vitro only,Not stated,Yes,No,No,No
+10,M00072,Yes,Copper,,Fungi,F. oxysporum f. sp. lycopersici,Tomato,Not clear,Not stated,Yes,No,No,No
+11,M08530,No,,,,,,,,,,,
+12,M04743,No,,,,,,,,,,,
+13,M00075,Yes,Silver,,Bacteria,Xanthomonas campestris,Tomato,Not clear,Green/biological,No,Yes,No,No
+14,M02404,Yes,Copper,,Fungi,Fusarium verticillioids,Maize,Field,Chemical,No,No,No,No
+15,M00122,Yes,Silver,Copper,Fungi,Puccinia trirticina,Wheat,Not clear,Not stated,Yes,Yes,No,No
+16,M09301,Yes,Zinc,Copper,Fungi,Rhizopus,Tomato,Postharvest/detached,Chemical,Yes,No,No,Yes
+17,M08793,No,,,,,,,,,,,
+18,M02772,No,,,,,,,,,,,
+19,M00662,Yes,Silver,,Fungi,Aspergillus niger,Avocado,Postharvest/detached,Green/biological,Yes,No,No,No
+20,M00006,Yes,Silver,,Fungi,Fusarium oxysporum,No,In vitro only,Not stated,Yes,No,No,No
+21,M02755,Yes,Silver,Copper,Fungi,"Sclerotium rolfsii, Magnaporthe oryzae K, Botrytis cinerea, and Colletotrichum gloeospodises ",Organe (isolated form diseased fruit),In vitro only,Chemical,Yes,No,No,No
+22,M00088,Yes,Copper,,Viruses,Zucchini yellow mosaic virus,Squash,Greenhouse/pot,Chemical,No,Yes,Yes,No
+23,M08159,Yes,Iron,,Bacteria,Xanthomonas oryzae pv. oryzae,Rice,In vitro only,Green/biological,Yes,No,No,No
+24,M01019,No,,,,,,,,,,,
+25,M03567,No,,,,,,,,,,,
+26,M06855,No,,,,,,,,,,,
+27,M07132,No,,,,,,,,,,,
+28,M00007,Yes,Copper,,Bacteria,Pseudomonas savastanoi pv. glycinea and Curtobacterium flaccumfaciens pv. flaccumfaciens,Soybean,Greenhouse/pot,Not stated,Yes,No,No,Yes
+29,M00100,Yes,Copper,,Fungi,Fusarium oxysporum f. sp. lactucae,Lettuce,Greenhouse/pot,Chemical,No,Yes,Yes,No
+30,M01122,No,,,,,,,,,,,
+31,M01047,No,,,,,,,,,,,
+32,M00049,Yes,Copper,,Fungi,Pyricularia grisea,Finger millet,Greenhouse/pot,Not stated,No,Yes,Yes,No
+33,M00193,Yes,Silver,,Fungi,fusarium culmorum,cereals,In vitro only,Not stated,Yes,No,No,No
+34,M00626,Yes,Copper,,Fungi,Fusarium oxysporum,Date palm,Not clear,Chemical,No,No,No,No
+35,M01213,Yes,Silver,Iron,Fungi,"Fusarium oxysporum , F. solani, F. subglutinans, Rhizoctonia solani, Botrytis cinerea, Colletotrichum gloeosporioides, Alternaria solani and Aspergillus niger ",No,In vitro only,Green/biological,Yes,No,No,No
+36,M00320,Yes,Zinc,,More than one group,"Fusarium oxysporum f. sp. melonis,Alternaria solani, Pseudomonas syringae pv. tomato",Tomato,Greenhouse/pot,Not stated,Yes,No,Yes,No
+37,M00346,Yes,Zinc,,Fungi,Alternaria solani,Faba bean ,Not clear,Chemical,No,Yes,No,No
+38,M00086,Yes,Zinc,,Fungi,Sclerotium rolfsii,No,In vitro only,Not stated,Yes,No,No,No
+39,M08787,No,,,,,,,,,,,
+40,M00218,Yes,Copper,,Fungi,Sclerotium rolfsii  and Cercospora longipes ,Sugar beet,Not clear,Chemical,Yes,Yes,Yes,No

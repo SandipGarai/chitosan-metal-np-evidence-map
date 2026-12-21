@@ -1,0 +1,572 @@
+item_no,rec_id,decision,exclusion_reason
+1,M02543,Exclude,2 No chitosan-metal combination (used separately or only one)
+2,M00106,Include,
+3,M06666,Exclude,1 Not about plant disease or a plant pathogen
+4,M07477,Include,
+5,M00723,Exclude,"4 Not original research (review, chapter, abstract only)"
+6,S00160,Include,
+7,M08646,Exclude,1 Not about plant disease or a plant pathogen
+8,M02305,Exclude,1 Not about plant disease or a plant pathogen
+9,M08127,Exclude,2 No chitosan-metal combination (used separately or only one)
+10,S00209,Exclude,1 Not about plant disease or a plant pathogen
+11,M03220,Exclude,1 Not about plant disease or a plant pathogen
+12,S00312,Exclude,1 Not about plant disease or a plant pathogen
+13,M00052,Unsure,
+14,M02653,Exclude,"4 Not original research (review, chapter, abstract only)"
+15,M00008,Include,
+16,M01840,Exclude,1 Not about plant disease or a plant pathogen
+17,M08552,Unsure,
+18,M07797,Exclude,1 Not about plant disease or a plant pathogen
+19,M00971,Exclude,"4 Not original research (review, chapter, abstract only)"
+20,M07074,Unsure,
+21,M07711,Exclude,5 No test against a pathogen (synthesis/growth/nutrition only)
+22,S00205,Exclude,2 No chitosan-metal combination (used separately or only one)
+23,M02808,Exclude,1 Not about plant disease or a plant pathogen
+24,M04390,Exclude,"4 Not original research (review, chapter, abstract only)"
+25,M02876,Unsure,
+26,M09805,Unsure,
+27,M09982,Unsure,
+28,M08195,Exclude,1 Not about plant disease or a plant pathogen
+29,M08295,Unsure,
+30,M02228,Exclude,1 Not about plant disease or a plant pathogen
+31,M01267,Include,
+32,M02690,Exclude,1 Not about plant disease or a plant pathogen
+33,S00227,Exclude,1 Not about plant disease or a plant pathogen
+34,M02470,Exclude,1 Not about plant disease or a plant pathogen
+35,M05318,Exclude,1 Not about plant disease or a plant pathogen
+36,M05179,Unsure,
+37,M03098,Exclude,"4 Not original research (review, chapter, abstract only)"
+38,M00162,Exclude,1 Not about plant disease or a plant pathogen
+39,S00520,Exclude,"3 Material out of scope (e.g. selenium, silica, sulfur only)"
+40,M04745,Exclude,1 Not about plant disease or a plant pathogen
+41,M02221,Exclude,1 Not about plant disease or a plant pathogen
+42,M06939,Exclude,1 Not about plant disease or a plant pathogen. NOT ON PLANT DISEASE MANAGEMENT
+43,M07132,Unsure,
+44,M02612,Unsure,
+45,M00362,Include,
+46,M08154,Exclude,1 Not about plant disease or a plant pathogen
+47,M02327,Exclude,2 No chitosan-metal combination (used separately or only one)
+48,M09698,Unsure,
+49,M03637,Exclude,"4 Not original research (review, chapter, abstract only)"
+50,M09301,Include,
+51,M07731,Exclude,1 Not about plant disease or a plant pathogen
+52,M00430,Exclude,"4 Not original research (review, chapter, abstract only)"
+53,M00616,Exclude,1 Not about plant disease or a plant pathogen
+54,M09071,Unsure,
+55,M00017,Include,
+56,M00075,Include,
+57,M01183,Exclude,1 Not about plant disease or a plant pathogen
+58,M02863,Unsure,
+59,S00762,Exclude,"3 Material out of scope (e.g. selenium, silica, sulfur only)"
+60,M00713,Exclude,"4 Not original research (review, chapter, abstract only)"
+61,M01039,Exclude,1 Not about plant disease or a plant pathogen
+62,M02850,Unsure,
+63,M02901,Unsure,
+64,S00223,Exclude,1 Not about plant disease or a plant pathogen
+65,M02755,Include,
+66,M00379,Unsure,
+67,M00021,Unsure,
+68,M04599,Exclude,"4 Not original research (review, chapter, abstract only)"
+69,M01672,Unsure,
+70,M00490,Exclude,1 Not about plant disease or a plant pathogen
+71,M03363,Exclude,"4 Not original research (review, chapter, abstract only)"
+72,M06225,Exclude,1 Not about plant disease or a plant pathogen
+73,M02904,Unsure,
+74,M06547,Unsure,
+75,M03769,Exclude,1 Not about plant disease or a plant pathogen
+76,M00200,Include,
+77,M01784,Exclude,1 Not about plant disease or a plant pathogen
+78,M00602,Exclude,1 Not about plant disease or a plant pathogen
+79,S00238,Include,
+80,M00359,Exclude,"4 Not original research (review, chapter, abstract only)"
+81,M05705,Exclude,"4 Not original research (review, chapter, abstract only)"
+82,S00316,Exclude,1 Not about plant disease or a plant pathogen
+83,M06780,Exclude,1 Not about plant disease or a plant pathogen
+84,M08932,Exclude,2 No chitosan-metal combination (used separately or only one)
+85,M00048,Include,
+86,M00055,Exclude,2 No chitosan-metal combination (used separately or only one)
+87,M09284,Unsure,
+88,M02404,Include,
+89,M00603,Unsure,
+90,M09229,Exclude,1 Not about plant disease or a plant pathogen
+91,M05091,Exclude,1 Not about plant disease or a plant pathogen
+92,M02933,Exclude,1 Not about plant disease or a plant pathogen
+93,M08708,Unsure,
+94,M05415,Exclude,2 No chitosan-metal combination (used separately or only one)
+95,M08450,Exclude,1 Not about plant disease or a plant pathogen
+96,M07822,Exclude,1 Not about plant disease or a plant pathogen
+97,M09908,Unsure,
+98,M02346,Exclude,1 Not about plant disease or a plant pathogen
+99,M02770,Unsure,
+100,M09881,Unsure,
+101,M00218,Include,
+102,S00141,Exclude,1 Not about plant disease or a plant pathogen
+103,M02332,Exclude,"4 Not original research (review, chapter, abstract only)"
+104,M00023,Include,
+105,M00618,Exclude,1 Not about plant disease or a plant pathogen
+106,M07756,Exclude,1 Not about plant disease or a plant pathogen
+107,M00143,Exclude,1 Not about plant disease or a plant pathogen
+108,S00375,Exclude,1 Not about plant disease or a plant pathogen
+109,M00295,Include,
+110,S00017,Exclude,1 Not about plant disease or a plant pathogen
+111,M00027,Include,
+112,M05226,Exclude,1 Not about plant disease or a plant pathogen
+113,M01052,Exclude,"4 Not original research (review, chapter, abstract only)"
+114,S01071,Exclude,1 Not about plant disease or a plant pathogen
+115,M09567,Exclude,1 Not about plant disease or a plant pathogen
+116,M01234,Include,
+117,M08869,Unsure,
+118,M00280,Exclude,"4 Not original research (review, chapter, abstract only)"
+119,M01240,Include,
+120,M00367,Include,
+121,M09054,Unsure,
+122,M06062,Exclude,6 Other (write in Comment)
+123,M02885,Exclude,
+124,M08094,Unsure,
+125,M00211,Include,
+126,S00244,Exclude,1 Not about plant disease or a plant pathogen
+127,M01162,Exclude,"4 Not original research (review, chapter, abstract only)"
+128,M02096,Exclude,1 Not about plant disease or a plant pathogen
+129,M04350,Exclude,"4 Not original research (review, chapter, abstract only)"
+130,S00433,Exclude,2 No chitosan-metal combination (used separately or only one)
+131,M08101,Unsure,
+132,M00058,Unsure,
+133,M03809,Exclude,2 No chitosan-metal combination (used separately or only one)
+134,S00363,Exclude,1 Not about plant disease or a plant pathogen
+135,M00003,Include,
+136,M02070,Exclude,1 Not about plant disease or a plant pathogen
+137,M00646,Exclude,1 Not about plant disease or a plant pathogen
+138,M03806,Exclude,"4 Not original research (review, chapter, abstract only)"
+139,S00561,Include,
+140,M01252,Exclude,1 Not about plant disease or a plant pathogen
+141,M02899,Unsure,
+142,M00805,Exclude,2 No chitosan-metal combination (used separately or only one)
+143,S00346,Exclude,1 Not about plant disease or a plant pathogen
+144,M00040,Exclude,1 Not about plant disease or a plant pathogen
+145,M09714,Exclude,1 Not about plant disease or a plant pathogen
+146,M00500,Exclude,"4 Not original research (review, chapter, abstract only)"
+147,M02226,Exclude,2 No chitosan-metal combination (used separately or only one)
+148,S00342,Exclude,2 No chitosan-metal combination (used separately or only one)
+149,S00130,Exclude,"3 Material out of scope (e.g. selenium, silica, sulfur only)"
+150,M07709,Unsure,
+151,M09274,Exclude,1 Not about plant disease or a plant pathogen
+152,M08923,Exclude,2 No chitosan-metal combination (used separately or only one)
+153,M01020,Exclude,1 Not about plant disease or a plant pathogen
+154,M01187,Unsure,
+155,S00751,Exclude,"3 Material out of scope (e.g. selenium, silica, sulfur only)"
+156,M00007,Include,
+157,S00438,Exclude,1 Not about plant disease or a plant pathogen
+158,M07982,Exclude,6 Other (write in Comment)
+159,M02112,Exclude,1 Not about plant disease or a plant pathogen
+160,M02862,Unsure,
+161,S00011,Exclude,1 Not about plant disease or a plant pathogen
+162,M00179,Exclude,1 Not about plant disease or a plant pathogen
+163,M00637,Exclude,1 Not about plant disease or a plant pathogen
+164,M01197,Exclude,1 Not about plant disease or a plant pathogen
+165,M00997,Exclude,2 No chitosan-metal combination (used separately or only one)
+166,M08428,Unsure,
+167,M09083,Unsure,
+168,M08876,Unsure,
+169,M07556,Exclude,"4 Not original research (review, chapter, abstract only)"
+170,M05090,Exclude,1 Not about plant disease or a plant pathogen
+171,S00877,Exclude,2 No chitosan-metal combination (used separately or only one)
+172,S00399,Exclude,1 Not about plant disease or a plant pathogen
+173,M05287,Exclude,"4 Not original research (review, chapter, abstract only)"
+174,M00172,Exclude,"4 Not original research (review, chapter, abstract only)"
+175,M01958,Unsure,
+176,S00687,Exclude,"3 Material out of scope (e.g. selenium, silica, sulfur only)"
+177,M03109,Exclude,"4 Not original research (review, chapter, abstract only)"
+178,M04190,Exclude,1 Not about plant disease or a plant pathogen
+179,M06207,Exclude,2 No chitosan-metal combination (used separately or only one)
+180,M07775,Exclude,1 Not about plant disease or a plant pathogen
+181,M00194,Unsure,
+182,M00006,Exclude,"4 Not original research (review, chapter, abstract only)"
+183,M06524,Exclude,1 Not about plant disease or a plant pathogen
+184,M04019,Exclude,1 Not about plant disease or a plant pathogen
+185,M09350,Unsure,
+186,M00038,Exclude,1 Not about plant disease or a plant pathogen
+187,M00070,Exclude,1 Not about plant disease or a plant pathogen
+188,M00192,Unsure,
+189,M00088,Include,
+190,M01199,Unsure,
+191,M04528,Exclude,2 No chitosan-metal combination (used separately or only one)
+192,M01916,Exclude,"4 Not original research (review, chapter, abstract only)"
+193,M00168,Exclude,1 Not about plant disease or a plant pathogen
+194,M07487,Exclude,1 Not about plant disease or a plant pathogen
+195,M01896,Exclude,1 Not about plant disease or a plant pathogen
+196,M00522,Exclude,1 Not about plant disease or a plant pathogen
+197,M01273,Exclude,"4 Not original research (review, chapter, abstract only)"
+198,M09550,Exclude,2 No chitosan-metal combination (used separately or only one)
+199,M03845,Unsure,
+200,M08342,Exclude,1 Not about plant disease or a plant pathogen
+201,S00288,Exclude,2 No chitosan-metal combination (used separately or only one)
+202,M01099,Exclude,"4 Not original research (review, chapter, abstract only)"
+203,M09339,Unsure,
+204,M06029,Exclude,2 No chitosan-metal combination (used separately or only one)
+205,S00224,Exclude,2 No chitosan-metal combination (used separately or only one)
+206,M00160,Exclude,"4 Not original research (review, chapter, abstract only)"
+207,S00897,Exclude,2 No chitosan-metal combination (used separately or only one)
+208,M00634,Exclude,1 Not about plant disease or a plant pathogen
+209,M09674,Unsure,
+210,M00086,Include,
+211,M07817,Unsure,
+212,M02730,Include,
+213,S00879,Exclude,1 Not about plant disease or a plant pathogen
+214,M00239,Unsure,
+215,M00376,Include,
+216,M02264,Exclude,"4 Not original research (review, chapter, abstract only)"
+217,S00702,Exclude,2 No chitosan-metal combination (used separately or only one)
+218,M02681,Unsure,
+219,M10007,Unsure,
+220,M07022,Exclude,1 Not about plant disease or a plant pathogen
+221,M01091,Exclude,1 Not about plant disease or a plant pathogen
+222,M00573,Include,
+223,M00013,Include,
+224,M09641,Unsure,
+225,M00110,Unsure,
+226,M00081,Include,
+227,M02589,Exclude,1 Not about plant disease or a plant pathogen
+228,M01260,Unsure,
+229,M00118,Exclude,"3 Material out of scope (e.g. selenium, silica, sulfur only)"
+230,M08702,Unsure,
+231,M02098,Exclude,1 Not about plant disease or a plant pathogen
+232,M07390,Exclude,"4 Not original research (review, chapter, abstract only)"
+233,M08188,Exclude,1 Not about plant disease or a plant pathogen
+234,M08269,Exclude,1 Not about plant disease or a plant pathogen
+235,M00277,Exclude,1 Not about plant disease or a plant pathogen
+236,M00085,Include,
+237,M00508,Include,
+238,M03180,Exclude,"4 Not original research (review, chapter, abstract only)"
+239,M02485,Exclude,1 Not about plant disease or a plant pathogen
+240,M00212,Exclude,"4 Not original research (review, chapter, abstract only)"
+241,M02488,Unsure,
+242,M02094,Exclude,"4 Not original research (review, chapter, abstract only)"
+243,M07287,Exclude,2 No chitosan-metal combination (used separately or only one)
+244,M00041,Unsure,
+245,M04816,Unsure,
+246,M02288,Exclude,1 Not about plant disease or a plant pathogen
+247,M00284,Unsure,
+248,M00863,Exclude,"4 Not original research (review, chapter, abstract only)"
+249,M10048,Unsure,
+250,S00862,Exclude,1 Not about plant disease or a plant pathogen
+251,M08812,Exclude,1 Not about plant disease or a plant pathogen
+252,S00116,Unsure,
+253,M09844,Unsure,
+254,M00078,Include,
+255,M08732,Unsure,
+256,M00020,Include,
+257,M00370,Exclude,1 Not about plant disease or a plant pathogen
+258,M09459,Exclude,1 Not about plant disease or a plant pathogen
+259,M00374,Exclude,"4 Not original research (review, chapter, abstract only)"
+260,M00114,Include,
+261,M00513,Exclude,1 Not about plant disease or a plant pathogen
+262,S00368,Exclude,1 Not about plant disease or a plant pathogen
+263,M06376,Exclude,1 Not about plant disease or a plant pathogen
+264,M02559,Unsure,
+265,S00386,Include,
+266,M07396,Exclude,1 Not about plant disease or a plant pathogen
+267,M01722,Unsure,
+268,M00549,Exclude,
+269,M08510,Exclude,1 Not about plant disease or a plant pathogen
+270,M00705,Exclude,"4 Not original research (review, chapter, abstract only)"
+271,M00195,Exclude,"4 Not original research (review, chapter, abstract only)"
+272,S00684,Exclude,"3 Material out of scope (e.g. selenium, silica, sulfur only)"
+273,M09869,Unsure,
+274,M03759,Exclude,"4 Not original research (review, chapter, abstract only)"
+275,M00657,Exclude,1 Not about plant disease or a plant pathogen
+276,M08410,Unsure,
+277,M00519,Exclude,1 Not about plant disease or a plant pathogen
+278,M02092,Unsure,
+279,M04916,Exclude,2 No chitosan-metal combination (used separately or only one)
+280,M01920,Exclude,"4 Not original research (review, chapter, abstract only)"
+281,M00120,Include,
+282,M00660,Unsure,
+283,M00319,Exclude,1 Not about plant disease or a plant pathogen
+284,M02666,Exclude,"3 Material out of scope (e.g. selenium, silica, sulfur only)"
+285,M01271,Exclude,2 No chitosan-metal combination (used separately or only one)
+286,M05805,Exclude,2 No chitosan-metal combination (used separately or only one)
+287,M01115,Exclude,"4 Not original research (review, chapter, abstract only)"
+288,M00854,Include,
+289,M08841,Unsure,
+290,M09080,Unsure,
+291,M00256,Include,
+292,M04526,Exclude,2 No chitosan-metal combination (used separately or only one)
+293,M09351,Unsure,
+294,M00449,Exclude,1 Not about plant disease or a plant pathogen
+295,S00568,Exclude,1 Not about plant disease or a plant pathogen
+296,S00908,Exclude,1 Not about plant disease or a plant pathogen
+297,M00049,Include,
+298,M00571,Unsure,
+299,M01161,Include,
+300,M00987,Exclude,1 Not about plant disease or a plant pathogen
+301,M08986,Include,
+302,M00596,Exclude,1 Not about plant disease or a plant pathogen
+303,M00401,Exclude,"4 Not original research (review, chapter, abstract only)"
+304,M04673,Exclude,1 Not about plant disease or a plant pathogen
+305,M06836,Exclude,1 Not about plant disease or a plant pathogen
+306,M01638,Unsure,
+307,M09870,Unsure,
+308,S00606,Unsure,
+309,M01182,Exclude,2 No chitosan-metal combination (used separately or only one)
+310,M04058,Exclude,2 No chitosan-metal combination (used separately or only one)
+311,M02467,Include,
+312,M02694,Exclude,1 Not about plant disease or a plant pathogen
+313,M07814,Unsure,
+314,S00194,Unsure,
+315,M00107,Exclude,"3 Material out of scope (e.g. selenium, silica, sulfur only)"
+316,M06725,Exclude,1 Not about plant disease or a plant pathogen
+317,M02465,Exclude,1 Not about plant disease or a plant pathogen
+318,M06731,Exclude,1 Not about plant disease or a plant pathogen
+319,M09890,Unsure,
+320,M08793,Exclude,2 No chitosan-metal combination (used separately or only one)
+321,M02651,Include,
+322,M07425,Exclude,2 No chitosan-metal combination (used separately or only one)
+323,M00463,Unsure,
+324,M02762,Include,
+325,M06219,Exclude,2 No chitosan-metal combination (used separately or only one)
+326,M05138,Unsure,
+327,M00363,Include,
+328,M00862,Unsure,
+329,M00098,Exclude,"4 Not original research (review, chapter, abstract only)"
+330,S00589,Exclude,2 No chitosan-metal combination (used separately or only one)
+331,M02149,Unsure,
+332,M00662,Include,
+333,M09891,Unsure,
+334,M06840,Exclude,2 No chitosan-metal combination (used separately or only one)
+335,M01040,Exclude,"3 Material out of scope (e.g. selenium, silica, sulfur only)"
+336,M02704,Exclude,"3 Material out of scope (e.g. selenium, silica, sulfur only)"
+337,M00216,Include,
+338,M00005,Include,
+339,M00042,Exclude,1 Not about plant disease or a plant pathogen
+340,M02772,Exclude,"4 Not original research (review, chapter, abstract only)"
+341,M04570,Exclude,1 Not about plant disease or a plant pathogen
+342,M05329,Exclude,1 Not about plant disease or a plant pathogen
+343,M00004,Exclude,2 No chitosan-metal combination (used separately or only one)
+344,M01018,Unsure,
+345,M07471,Exclude,"4 Not original research (review, chapter, abstract only)"
+346,M00346,Include,
+347,M01938,Exclude,1 Not about plant disease or a plant pathogen
+348,M07502,Unsure,
+349,M01163,Include,
+350,M09623,Exclude,1 Not about plant disease or a plant pathogen
+351,M01138,Exclude,1 Not about plant disease or a plant pathogen
+352,M06727,Exclude,"4 Not original research (review, chapter, abstract only)"
+353,M08162,Exclude,"4 Not original research (review, chapter, abstract only)"
+354,M07433,Exclude,2 No chitosan-metal combination (used separately or only one)
+355,M00760,Exclude,1 Not about plant disease or a plant pathogen
+356,M01210,Exclude,"4 Not original research (review, chapter, abstract only)"
+357,S00068,Exclude,5 No test against a pathogen (synthesis/growth/nutrition only)
+358,M00100,Include,
+359,M01196,Unsure,
+360,M04341,Exclude,2 No chitosan-metal combination (used separately or only one)
+361,M09040,Include,
+362,M08897,Exclude,1 Not about plant disease or a plant pathogen
+363,M00278,Exclude,"4 Not original research (review, chapter, abstract only)"
+364,M09632,Unsure,
+365,M01281,Unsure,
+366,M02177,Exclude,1 Not about plant disease or a plant pathogen
+367,M00067,Include,
+368,M01229,Exclude,2 No chitosan-metal combination (used separately or only one)
+369,M00530,Exclude,"4 Not original research (review, chapter, abstract only)"
+370,S00509,Exclude,1 Not about plant disease or a plant pathogen
+371,M09190,Exclude,2 No chitosan-metal combination (used separately or only one)
+372,M06118,Exclude,2 No chitosan-metal combination (used separately or only one)
+373,M00582,Exclude,1 Not about plant disease or a plant pathogen
+374,M00108,Include,
+375,S00697,Exclude,1 Not about plant disease or a plant pathogen
+376,M02683,Unsure,
+377,M00654,Include,
+378,M00505,Exclude,"4 Not original research (review, chapter, abstract only)"
+379,M00512,Exclude,1 Not about plant disease or a plant pathogen
+380,M02827,Exclude,1 Not about plant disease or a plant pathogen
+381,M05876,Unsure,
+382,M02649,Exclude,2 No chitosan-metal combination (used separately or only one)
+383,M02411,Exclude,1 Not about plant disease or a plant pathogen
+384,M00653,Include,
+385,M00371,Include,
+386,M09172,Exclude,1 Not about plant disease or a plant pathogen
+387,S00445,Exclude,2 No chitosan-metal combination (used separately or only one)
+388,S00135,Exclude,2 No chitosan-metal combination (used separately or only one)
+389,M00034,Exclude,1 Not about plant disease or a plant pathogen
+390,M01228,Unsure,
+391,M08515,Exclude,2 No chitosan-metal combination (used separately or only one)
+392,M07739,Exclude,1 Not about plant disease or a plant pathogen
+393,S00804,Exclude,
+394,S00133,Unsure,
+395,M03564,Unsure,
+396,M00147,Exclude,1 Not about plant disease or a plant pathogen
+397,M01170,Include,
+398,M02480,Exclude,2 No chitosan-metal combination (used separately or only one)
+399,M09694,Unsure,
+400,M00378,Include,
+401,M04443,Exclude,"4 Not original research (review, chapter, abstract only)"
+402,S00785,Exclude,2 No chitosan-metal combination (used separately or only one)
+403,M09685,Exclude,1 Not about plant disease or a plant pathogen
+404,M09970,Unsure,
+405,M05977,Exclude,1 Not about plant disease or a plant pathogen
+406,M02483,Unsure,
+407,M02308,Exclude,1 Not about plant disease or a plant pathogen
+408,M00122,Unsure,
+409,S00727,Exclude,5 No test against a pathogen (synthesis/growth/nutrition only)
+410,M09643,Unsure,
+411,M01296,Unsure,
+412,M00686,Unsure,
+413,M00619,Include,
+414,M00297,Exclude,"4 Not original research (review, chapter, abstract only)"
+415,M06795,Exclude,2 No chitosan-metal combination (used separately or only one)
+416,M09827,Unsure,
+417,M01897,Exclude,1 Not about plant disease or a plant pathogen
+418,M00009,Exclude,2 No chitosan-metal combination (used separately or only one)
+419,M07163,Exclude,1 Not about plant disease or a plant pathogen
+420,M00852,Exclude,1 Not about plant disease or a plant pathogen
+421,M02359,Include,
+422,M02638,Include,
+423,M00083,Include,
+424,M00667,Exclude,"4 Not original research (review, chapter, abstract only)"
+425,M09809,Unsure,
+426,M04718,Unsure,
+427,M01569,Unsure,
+428,M00968,Unsure,
+429,S00285,Unsure,
+430,M06375,Exclude,2 No chitosan-metal combination (used separately or only one)
+431,S00255,Exclude,1 Not about plant disease or a plant pathogen
+432,M00173,Exclude,1 Not about plant disease or a plant pathogen
+433,S00458,Exclude,1 Not about plant disease or a plant pathogen
+434,M00298,Exclude,"4 Not original research (review, chapter, abstract only)"
+435,M00610,Exclude,1 Not about plant disease or a plant pathogen
+436,M00613,Unsure,
+437,M02687,Exclude,2 No chitosan-metal combination (used separately or only one)
+438,M00015,Include,
+439,M02271,Exclude,6 Other (write in Comment)
+440,M00227,Exclude,1 Not about plant disease or a plant pathogen
+441,M05489,Exclude,"4 Not original research (review, chapter, abstract only)"
+442,M09630,Exclude,2 No chitosan-metal combination (used separately or only one)
+443,M00626,Unsure,
+444,M00840,Exclude,1 Not about plant disease or a plant pathogen
+445,M08937,Unsure,
+446,M00025,Include,
+447,M09951,Unsure,
+448,M02006,Exclude,"3 Material out of scope (e.g. selenium, silica, sulfur only)"
+449,M09568,Unsure,
+450,M06385,Unsure,
+451,S00900,Exclude,6 Other (write in Comment)
+452,M08578,Exclude,2 No chitosan-metal combination (used separately or only one)
+453,M00087,Unsure,
+454,M00193,Unsure,
+455,M03121,Include,
+456,M00001,Include,
+457,M09895,Unsure,
+458,M00010,Include,
+459,M00043,Exclude,"4 Not original research (review, chapter, abstract only)"
+460,M02751,Include,
+461,M00350,Include,
+462,M08718,Unsure,
+463,M01224,Include,
+464,M00311,Exclude,1 Not about plant disease or a plant pathogen
+465,M02437,Exclude,1 Not about plant disease or a plant pathogen
+466,M00309,Unsure,
+467,M00627,Include,
+468,M07701,Unsure,
+469,S00247,Exclude,2 No chitosan-metal combination (used separately or only one)
+470,M02161,Exclude,1 Not about plant disease or a plant pathogen
+471,M01586,Exclude,1 Not about plant disease or a plant pathogen
+472,M01081,Unsure,
+473,S00038,Exclude,1 Not about plant disease or a plant pathogen
+474,M08689,Unsure,
+475,M00656,Exclude,"3 Material out of scope (e.g. selenium, silica, sulfur only)"
+476,M00946,Exclude,"4 Not original research (review, chapter, abstract only)"
+477,M09538,Exclude,2 No chitosan-metal combination (used separately or only one)
+478,M06768,Exclude,1 Not about plant disease or a plant pathogen
+479,M00053,Exclude,"4 Not original research (review, chapter, abstract only)"
+480,M00033,Exclude,1 Not about plant disease or a plant pathogen
+481,M00094,Include,
+482,M03965,Exclude,2 No chitosan-metal combination (used separately or only one)
+483,M05604,Exclude,1 Not about plant disease or a plant pathogen
+484,M08271,Exclude,2 No chitosan-metal combination (used separately or only one)
+485,M07486,Exclude,"4 Not original research (review, chapter, abstract only)"
+486,M09228,Exclude,1 Not about plant disease or a plant pathogen
+487,M02905,Unsure,
+488,M07288,Exclude,1 Not about plant disease or a plant pathogen
+489,M01152,Unsure,
+490,M04496,Exclude,"4 Not original research (review, chapter, abstract only)"
+491,M00354,Include,
+492,M06217,Unsure,
+493,M07578,Unsure,
+494,M10024,Unsure,
+495,M01019,Exclude,2 No chitosan-metal combination (used separately or only one)
+496,S00575,Exclude,2 No chitosan-metal combination (used separately or only one)
+497,M02229,Exclude,1 Not about plant disease or a plant pathogen
+498,M09859,Unsure,
+499,M00612,Exclude,"3 Material out of scope (e.g. selenium, silica, sulfur only)"
+500,M06890,Unsure,
+501,M02729,Exclude,1 Not about plant disease or a plant pathogen
+502,M09978,Unsure,
+503,M08570,Exclude,2 No chitosan-metal combination (used separately or only one)
+504,M01333,Unsure,
+505,M04261,Exclude,"4 Not original research (review, chapter, abstract only)"
+506,S00310,Exclude,2 No chitosan-metal combination (used separately or only one)
+507,M08319,Unsure,
+508,M01007,Exclude,1 Not about plant disease or a plant pathogen
+509,M06402,Exclude,"4 Not original research (review, chapter, abstract only)"
+510,M09325,Unsure,
+511,M00016,Include,
+512,M05227,Exclude,2 No chitosan-metal combination (used separately or only one)
+513,M07769,Exclude,"4 Not original research (review, chapter, abstract only)"
+514,M01635,Exclude,"4 Not original research (review, chapter, abstract only)"
+515,M01067,Unsure,
+516,M00215,Include,
+517,M02680,Unsure,
+518,M02438,Exclude,2 No chitosan-metal combination (used separately or only one)
+519,M05310,Exclude,1 Not about plant disease or a plant pathogen
+520,M02499,Exclude,2 No chitosan-metal combination (used separately or only one)
+521,M00305,Include,
+522,M09917,Unsure,
+523,M04285,Exclude,1 Not about plant disease or a plant pathogen
+524,M08282,Exclude,6 Other (write in Comment)
+525,S00675,Exclude,1 Not about plant disease or a plant pathogen
+526,M01103,Exclude,1 Not about plant disease or a plant pathogen
+527,M00356,Exclude,2 No chitosan-metal combination (used separately or only one)
+528,M08270,Exclude,"4 Not original research (review, chapter, abstract only)"
+529,M02761,Include,
+530,S00541,Unsure,
+531,M08909,Include,
+532,S00024,Unsure,
+533,M03196,Exclude,"4 Not original research (review, chapter, abstract only)"
+534,M01946,Exclude,1 Not about plant disease or a plant pathogen
+535,M02395,Exclude,1 Not about plant disease or a plant pathogen
+536,M03912,Exclude,"4 Not original research (review, chapter, abstract only)"
+537,S00472,Exclude,1 Not about plant disease or a plant pathogen
+538,M05133,Exclude,2 No chitosan-metal combination (used separately or only one)
+539,M00054,Include,
+540,M08151,Exclude,2 No chitosan-metal combination (used separately or only one)
+541,M08278,Exclude,1 Not about plant disease or a plant pathogen
+542,S00820,Exclude,1 Not about plant disease or a plant pathogen
+543,M08699,Unsure,
+544,M00658,Unsure,
+545,M00128,Include,
+546,M04248,Exclude,"4 Not original research (review, chapter, abstract only)"
+547,M05290,Unsure,
+548,M02897,Unsure,
+549,M00125,Unsure,
+550,M02744,Unsure,
+551,M09781,Exclude,"3 Material out of scope (e.g. selenium, silica, sulfur only)"
+552,S00214,Exclude,"4 Not original research (review, chapter, abstract only)"
+553,S00558,Exclude,1 Not about plant disease or a plant pathogen
+554,M02611,Unsure,
+555,M00019,Include,
+556,M01122,Exclude,2 No chitosan-metal combination (used separately or only one)
+557,M02237,Include,
+558,M09379,Unsure,
+559,M09006,Unsure,
+560,M08534,Unsure,
+561,M09316,Exclude,1 Not about plant disease or a plant pathogen
+562,M02844,Exclude,1 Not about plant disease or a plant pathogen
+563,M02452,Include,
+564,M02972,Exclude,"4 Not original research (review, chapter, abstract only)"
+565,M00240,Exclude,1 Not about plant disease or a plant pathogen
+566,M00638,Include,
+567,M05975,Exclude,1 Not about plant disease or a plant pathogen
+568,M00115,Unsure,
+569,M01008,Unsure,
+570,M00784,Exclude,2 No chitosan-metal combination (used separately or only one)
+571,M08530,Exclude,2 No chitosan-metal combination (used separately or only one)

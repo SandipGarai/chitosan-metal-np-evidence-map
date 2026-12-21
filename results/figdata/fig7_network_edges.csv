@@ -1,0 +1,634 @@
+source,target,weight
+antibacterial activity,chitosan nanoparticles,5
+antibacterial activity,green synthesis,29
+antibacterial activity,zinc oxide nanoparticles,18
+antibacterial activity,antifungal activity,15
+antibacterial activity,silver nanoparticles,74
+antibacterial activity,nanocomposite,16
+antibacterial activity,copper oxide nanoparticles,7
+antibacterial activity,antioxidant,20
+antibacterial activity,food packaging,10
+antibacterial activity,hydrogel,4
+antibacterial activity,wound healing,29
+antibacterial activity,titanium dioxide,4
+antibacterial activity,biocompatibility,9
+antibacterial activity,electrospinning,8
+antibacterial activity,nanofibers,5
+antibacterial activity,graphene oxide,6
+antibacterial activity,photocatalysis,6
+antibacterial activity,polyvinyl alcohol,3
+antibacterial activity,drug delivery,5
+antibacterial activity,shelf life,1
+antibacterial activity,food preservation,1
+antibacterial activity,mechanical properties,2
+antibacterial activity,cytotoxicity,10
+antibacterial activity,biopolymer,4
+antibacterial activity,coating,6
+antibacterial activity,adsorption,3
+antibacterial activity,reactive oxygen species,4
+antibacterial activity,anticancer,9
+antibacterial activity,antibiofilm,7
+antibacterial activity,wound dressing,4
+antibacterial activity,anticancer activity,5
+antibacterial activity,oxidative stress,1
+antibacterial activity,metal nanoparticles,1
+antibacterial activity,tissue engineering,1
+antibacterial activity,immobilization,1
+antibacterial activity,biofilm,2
+antibacterial activity,iron oxide nanoparticles,7
+antibacterial activity,fruit preservation,4
+antibacterial activity,antimicrobial activity,3
+antibacterial activity,antioxidant activity,5
+antibacterial activity,curcumin,6
+antibacterial activity,staphylococcus aureus,6
+antibacterial activity,gold nanoparticles,6
+antibacterial activity,hydrogels,2
+antibacterial activity,copper nanoparticles,4
+antibacterial activity,nanomaterial,3
+antibacterial activity,carboxymethyl chitosan,3
+antibacterial activity,biopolymers,5
+antibacterial activity,antimicrobial resistance,3
+antibacterial activity,nanomaterials,1
+antibacterial activity,controlled release,1
+antibacterial activity,nanomedicine,1
+antibacterial activity,bactericidal,1
+antibacterial activity,nanotechnology,1
+antibacterial activity,essential oil,1
+silver nanoparticles,antifungal activity,16
+silver nanoparticles,nanotechnology,5
+silver nanoparticles,nanocomposite,27
+silver nanoparticles,electrospinning,9
+silver nanoparticles,antimicrobial activity,46
+silver nanoparticles,green synthesis,33
+silver nanoparticles,hydrogel,6
+silver nanoparticles,wound healing,27
+silver nanoparticles,antioxidant,8
+silver nanoparticles,food packaging,11
+silver nanoparticles,cytotoxicity,15
+silver nanoparticles,oxidative stress,3
+silver nanoparticles,bacteria,5
+silver nanoparticles,copper nanoparticles,8
+silver nanoparticles,copper oxide nanoparticles,1
+silver nanoparticles,mechanical properties,3
+silver nanoparticles,hydrogels,2
+silver nanoparticles,polyvinyl alcohol,5
+silver nanoparticles,zinc oxide nanoparticles,10
+silver nanoparticles,biopolymer,3
+silver nanoparticles,coating,9
+silver nanoparticles,carboxymethyl chitosan,2
+silver nanoparticles,biocompatibility,2
+silver nanoparticles,essential oil,1
+silver nanoparticles,fruit preservation,2
+silver nanoparticles,curcumin,2
+silver nanoparticles,chitosan nanoparticles,10
+silver nanoparticles,antibiofilm,5
+silver nanoparticles,anticancer,3
+silver nanoparticles,reactive oxygen species,4
+silver nanoparticles,wound dressing,4
+silver nanoparticles,antimicrobial resistance,4
+silver nanoparticles,nanomaterials,4
+silver nanoparticles,graphene oxide,4
+silver nanoparticles,immobilization,3
+silver nanoparticles,iron oxide nanoparticles,2
+silver nanoparticles,food preservation,1
+silver nanoparticles,antioxidant activity,5
+silver nanoparticles,titanium dioxide,2
+silver nanoparticles,nanomaterial,2
+silver nanoparticles,staphylococcus aureus,3
+silver nanoparticles,toxicity,2
+silver nanoparticles,controlled release,1
+silver nanoparticles,biofilm,2
+silver nanoparticles,drug delivery,1
+silver nanoparticles,anticancer activity,1
+silver nanoparticles,adsorption,1
+silver nanoparticles,nanofibers,2
+silver nanoparticles,shelf life,2
+silver nanoparticles,gold nanoparticles,2
+silver nanoparticles,nanomedicine,1
+silver nanoparticles,photocatalysis,1
+silver nanoparticles,biopolymers,3
+antimicrobial activity,toxicity,2
+antimicrobial activity,anticancer activity,6
+antimicrobial activity,copper oxide nanoparticles,5
+antimicrobial activity,nanocomposite,27
+antimicrobial activity,iron oxide nanoparticles,5
+antimicrobial activity,anticancer,8
+antimicrobial activity,titanium dioxide,6
+antimicrobial activity,antioxidant,19
+antimicrobial activity,food packaging,14
+antimicrobial activity,cytotoxicity,13
+antimicrobial activity,antifungal activity,3
+antimicrobial activity,metal nanoparticles,4
+antimicrobial activity,zinc oxide nanoparticles,18
+antimicrobial activity,biopolymer,7
+antimicrobial activity,green synthesis,25
+antimicrobial activity,nanomaterials,7
+antimicrobial activity,wound healing,10
+antimicrobial activity,biopolymers,4
+antimicrobial activity,nanotechnology,5
+antimicrobial activity,hydrogel,4
+antimicrobial activity,polyvinyl alcohol,1
+antimicrobial activity,coating,5
+antimicrobial activity,essential oil,4
+antimicrobial activity,photocatalysis,4
+antimicrobial activity,biocompatibility,3
+antimicrobial activity,biofilm,3
+antimicrobial activity,drug delivery,3
+antimicrobial activity,mechanical properties,4
+antimicrobial activity,encapsulation,4
+antimicrobial activity,food preservation,2
+antimicrobial activity,bactericidal,2
+antimicrobial activity,nanomaterial,1
+antimicrobial activity,antibiofilm,10
+antimicrobial activity,antimicrobial resistance,2
+antimicrobial activity,electrospinning,7
+antimicrobial activity,copper nanoparticles,3
+antimicrobial activity,staphylococcus aureus,3
+antimicrobial activity,shelf life,4
+antimicrobial activity,hydrogels,2
+antimicrobial activity,chitosan nanoparticles,2
+antimicrobial activity,antioxidant activity,5
+antimicrobial activity,bacteria,1
+antimicrobial activity,carboxymethyl chitosan,3
+antimicrobial activity,adsorption,2
+antimicrobial activity,wound dressing,2
+antimicrobial activity,graphene oxide,1
+antimicrobial activity,curcumin,2
+antimicrobial activity,gold nanoparticles,1
+nanocomposite,antifungal activity,7
+nanocomposite,shelf life,3
+nanocomposite,copper oxide nanoparticles,3
+nanocomposite,biopolymers,4
+nanocomposite,green synthesis,12
+nanocomposite,bactericidal,2
+nanocomposite,titanium dioxide,4
+nanocomposite,wound healing,7
+nanocomposite,nanomaterials,3
+nanocomposite,coating,2
+nanocomposite,biopolymer,5
+nanocomposite,food packaging,5
+nanocomposite,sustainable agriculture,1
+nanocomposite,anticancer,2
+nanocomposite,copper nanoparticles,3
+nanocomposite,antioxidant,1
+nanocomposite,food preservation,1
+nanocomposite,anticancer activity,1
+nanocomposite,biocompatibility,3
+nanocomposite,graphene oxide,3
+nanocomposite,zinc oxide nanoparticles,18
+nanocomposite,cytotoxicity,4
+nanocomposite,nanotechnology,2
+nanocomposite,antibiofilm,2
+nanocomposite,adsorption,5
+nanocomposite,gold nanoparticles,1
+nanocomposite,photocatalysis,2
+nanocomposite,iron oxide nanoparticles,3
+nanocomposite,carboxymethyl chitosan,1
+nanocomposite,antioxidant activity,2
+nanocomposite,oxidative stress,1
+nanocomposite,curcumin,1
+nanocomposite,nanomedicine,1
+nanocomposite,wound dressing,2
+nanocomposite,tissue engineering,1
+nanocomposite,hydrogel,1
+nanocomposite,metal nanoparticles,1
+nanocomposite,mechanical properties,2
+nanocomposite,immobilization,1
+green synthesis,chitosan nanoparticles,2
+green synthesis,zinc oxide nanoparticles,12
+green synthesis,biopolymers,4
+green synthesis,antifungal activity,2
+green synthesis,nanomaterials,2
+green synthesis,hydrogel,1
+green synthesis,wound healing,12
+green synthesis,biopolymer,6
+green synthesis,food packaging,5
+green synthesis,nanomaterial,2
+green synthesis,nanotechnology,3
+green synthesis,copper oxide nanoparticles,7
+green synthesis,cytotoxicity,4
+green synthesis,iron oxide nanoparticles,4
+green synthesis,biocompatibility,4
+green synthesis,reactive oxygen species,2
+green synthesis,antioxidant,5
+green synthesis,bactericidal,1
+green synthesis,sustainable agriculture,1
+green synthesis,titanium dioxide,4
+green synthesis,biofilm,1
+green synthesis,antioxidant activity,5
+green synthesis,wound dressing,1
+green synthesis,antimicrobial resistance,3
+green synthesis,shelf life,3
+green synthesis,metal nanoparticles,2
+green synthesis,anticancer activity,2
+green synthesis,coating,1
+green synthesis,anticancer,3
+green synthesis,adsorption,4
+green synthesis,essential oil,1
+green synthesis,curcumin,2
+green synthesis,electrospinning,2
+green synthesis,photocatalysis,3
+green synthesis,staphylococcus aureus,1
+green synthesis,nanomedicine,2
+green synthesis,immobilization,1
+green synthesis,copper nanoparticles,1
+green synthesis,gold nanoparticles,2
+green synthesis,drug delivery,1
+green synthesis,toxicity,1
+zinc oxide nanoparticles,chitosan nanoparticles,5
+zinc oxide nanoparticles,coating,7
+zinc oxide nanoparticles,food preservation,2
+zinc oxide nanoparticles,biopolymer,6
+zinc oxide nanoparticles,food packaging,8
+zinc oxide nanoparticles,antifungal activity,6
+zinc oxide nanoparticles,polyvinyl alcohol,2
+zinc oxide nanoparticles,shelf life,3
+zinc oxide nanoparticles,copper nanoparticles,2
+zinc oxide nanoparticles,wound healing,7
+zinc oxide nanoparticles,bacteria,3
+zinc oxide nanoparticles,oxidative stress,1
+zinc oxide nanoparticles,reactive oxygen species,2
+zinc oxide nanoparticles,electrospinning,3
+zinc oxide nanoparticles,wound dressing,5
+zinc oxide nanoparticles,antioxidant,3
+zinc oxide nanoparticles,cytotoxicity,2
+zinc oxide nanoparticles,photocatalysis,2
+zinc oxide nanoparticles,anticancer,2
+zinc oxide nanoparticles,biocompatibility,2
+zinc oxide nanoparticles,controlled release,3
+zinc oxide nanoparticles,carboxymethyl chitosan,1
+zinc oxide nanoparticles,titanium dioxide,3
+zinc oxide nanoparticles,nanomaterials,1
+zinc oxide nanoparticles,antibiofilm,1
+zinc oxide nanoparticles,graphene oxide,1
+zinc oxide nanoparticles,nanomaterial,1
+zinc oxide nanoparticles,mechanical properties,1
+zinc oxide nanoparticles,antimicrobial resistance,1
+zinc oxide nanoparticles,nanotechnology,2
+zinc oxide nanoparticles,biopolymers,1
+wound healing,hydrogel,6
+wound healing,copper nanoparticles,1
+wound healing,biopolymer,1
+wound healing,drug delivery,6
+wound healing,antioxidant,5
+wound healing,controlled release,1
+wound healing,copper oxide nanoparticles,1
+wound healing,staphylococcus aureus,1
+wound healing,bactericidal,1
+wound healing,iron oxide nanoparticles,3
+wound healing,cytotoxicity,1
+wound healing,tissue engineering,4
+wound healing,biopolymers,2
+wound healing,electrospinning,3
+wound healing,hydrogels,1
+wound healing,nanotechnology,2
+wound healing,wound dressing,3
+wound healing,nanomaterials,2
+wound healing,antifungal activity,1
+wound healing,anticancer,1
+wound healing,nanofibers,3
+wound healing,antioxidant activity,2
+wound healing,polyvinyl alcohol,1
+wound healing,nanomaterial,2
+wound healing,carboxymethyl chitosan,1
+wound healing,nanomedicine,3
+wound healing,antimicrobial resistance,1
+wound healing,biocompatibility,1
+food packaging,antioxidant,4
+food packaging,biopolymer,5
+food packaging,nanomaterials,4
+food packaging,copper oxide nanoparticles,2
+food packaging,coating,2
+food packaging,nanotechnology,4
+food packaging,biocompatibility,1
+food packaging,fruit preservation,3
+food packaging,reactive oxygen species,1
+food packaging,titanium dioxide,1
+food packaging,antioxidant activity,1
+food packaging,immobilization,1
+food packaging,mechanical properties,2
+food packaging,polyvinyl alcohol,1
+food packaging,copper nanoparticles,1
+food packaging,food preservation,2
+food packaging,biopolymers,1
+food packaging,shelf life,2
+food packaging,essential oil,2
+food packaging,metal nanoparticles,1
+food packaging,nanofibers,2
+food packaging,electrospinning,1
+antifungal activity,chitosan nanoparticles,1
+antifungal activity,copper nanoparticles,3
+antifungal activity,nanotechnology,2
+antifungal activity,antibiofilm,1
+antifungal activity,electrospinning,1
+antifungal activity,iron oxide nanoparticles,3
+antifungal activity,biopolymers,3
+antifungal activity,nanomaterials,1
+antifungal activity,antimicrobial resistance,2
+antifungal activity,biofilm,1
+antifungal activity,food preservation,1
+antifungal activity,cytotoxicity,2
+antifungal activity,encapsulation,2
+antifungal activity,oxidative stress,1
+antifungal activity,antioxidant,2
+antifungal activity,anticancer,1
+antifungal activity,biopolymer,1
+antifungal activity,essential oil,1
+antifungal activity,coating,1
+antifungal activity,fruit preservation,1
+antifungal activity,reactive oxygen species,1
+antifungal activity,biocompatibility,1
+antifungal activity,photocatalysis,1
+antifungal activity,antioxidant activity,1
+antifungal activity,titanium dioxide,1
+nanotechnology,drug delivery,8
+nanotechnology,metal nanoparticles,4
+nanotechnology,chitosan nanoparticles,3
+nanotechnology,nanomaterials,5
+nanotechnology,coating,1
+nanotechnology,biopolymers,1
+nanotechnology,antioxidant,3
+nanotechnology,immobilization,1
+nanotechnology,iron oxide nanoparticles,1
+nanotechnology,sustainable agriculture,3
+nanotechnology,bacteria,1
+nanotechnology,essential oil,3
+nanotechnology,oxidative stress,2
+nanotechnology,wound dressing,1
+nanotechnology,copper nanoparticles,2
+nanotechnology,shelf life,1
+nanotechnology,toxicity,3
+nanotechnology,antimicrobial resistance,1
+nanotechnology,reactive oxygen species,2
+nanotechnology,biopolymer,1
+nanotechnology,nanomedicine,1
+nanotechnology,antibiofilm,1
+nanotechnology,bactericidal,1
+nanotechnology,cytotoxicity,1
+nanotechnology,biofilm,1
+nanotechnology,anticancer,1
+nanotechnology,encapsulation,1
+antioxidant,biopolymer,2
+antioxidant,copper nanoparticles,1
+antioxidant,copper oxide nanoparticles,1
+antioxidant,encapsulation,3
+antioxidant,staphylococcus aureus,1
+antioxidant,polyvinyl alcohol,1
+antioxidant,fruit preservation,1
+antioxidant,nanomaterials,1
+antioxidant,gold nanoparticles,1
+antioxidant,mechanical properties,1
+antioxidant,antibiofilm,3
+antioxidant,antimicrobial resistance,1
+antioxidant,anticancer activity,2
+antioxidant,iron oxide nanoparticles,2
+antioxidant,curcumin,1
+antioxidant,biocompatibility,2
+antioxidant,hydrogel,2
+antioxidant,nanofibers,1
+antioxidant,adsorption,1
+antioxidant,electrospinning,1
+antioxidant,food preservation,1
+antioxidant,cytotoxicity,2
+antioxidant,shelf life,1
+antioxidant,reactive oxygen species,2
+antioxidant,anticancer,1
+chitosan nanoparticles,gold nanoparticles,2
+chitosan nanoparticles,sustainable agriculture,1
+chitosan nanoparticles,biopolymers,1
+chitosan nanoparticles,copper oxide nanoparticles,1
+chitosan nanoparticles,biopolymer,1
+chitosan nanoparticles,antimicrobial resistance,2
+chitosan nanoparticles,anticancer activity,1
+chitosan nanoparticles,biofilm,1
+chitosan nanoparticles,anticancer,1
+chitosan nanoparticles,oxidative stress,1
+chitosan nanoparticles,antioxidant activity,1
+nanomaterials,sustainable agriculture,1
+nanomaterials,biopolymers,1
+nanomaterials,nanofibers,1
+nanomaterials,antibiofilm,1
+nanomaterials,antimicrobial resistance,1
+nanomaterials,biocompatibility,2
+nanomaterials,reactive oxygen species,1
+nanomaterials,antioxidant activity,1
+nanomaterials,titanium dioxide,1
+nanomaterials,bacteria,3
+nanomaterials,immobilization,1
+nanomaterials,encapsulation,1
+nanomaterials,biopolymer,1
+nanomaterials,electrospinning,1
+nanomaterials,gold nanoparticles,1
+nanomaterials,biofilm,1
+nanomaterials,tissue engineering,1
+nanomaterials,drug delivery,1
+nanomaterials,controlled release,1
+nanomaterials,toxicity,1
+nanomaterials,curcumin,1
+nanomaterials,adsorption,1
+cytotoxicity,copper oxide nanoparticles,3
+cytotoxicity,antibiofilm,1
+cytotoxicity,curcumin,1
+cytotoxicity,graphene oxide,1
+cytotoxicity,hydrogels,1
+cytotoxicity,immobilization,1
+cytotoxicity,photocatalysis,1
+cytotoxicity,metal nanoparticles,1
+cytotoxicity,shelf life,1
+cytotoxicity,titanium dioxide,1
+iron oxide nanoparticles,immobilization,3
+iron oxide nanoparticles,biocompatibility,1
+iron oxide nanoparticles,biofilm,1
+iron oxide nanoparticles,antibiofilm,1
+iron oxide nanoparticles,drug delivery,1
+iron oxide nanoparticles,adsorption,1
+iron oxide nanoparticles,antioxidant activity,1
+iron oxide nanoparticles,graphene oxide,2
+iron oxide nanoparticles,anticancer activity,1
+iron oxide nanoparticles,mechanical properties,1
+drug delivery,adsorption,1
+drug delivery,biopolymer,2
+drug delivery,controlled release,1
+drug delivery,hydrogel,1
+drug delivery,tissue engineering,1
+drug delivery,biocompatibility,1
+drug delivery,anticancer,1
+drug delivery,encapsulation,1
+drug delivery,essential oil,1
+drug delivery,nanomedicine,2
+drug delivery,oxidative stress,1
+drug delivery,antimicrobial resistance,1
+drug delivery,staphylococcus aureus,1
+biocompatibility,electrospinning,1
+biocompatibility,nanofibers,1
+biocompatibility,anticancer activity,2
+biocompatibility,graphene oxide,1
+biocompatibility,titanium dioxide,1
+biocompatibility,polyvinyl alcohol,1
+biocompatibility,bactericidal,1
+biocompatibility,gold nanoparticles,1
+biocompatibility,biopolymer,2
+biocompatibility,tissue engineering,2
+biocompatibility,curcumin,1
+biocompatibility,antioxidant activity,2
+biocompatibility,hydrogel,1
+biocompatibility,antibiofilm,1
+biocompatibility,toxicity,2
+biocompatibility,biopolymers,2
+biocompatibility,controlled release,1
+biocompatibility,biofilm,1
+biocompatibility,photocatalysis,1
+coating,food preservation,1
+coating,essential oil,2
+coating,copper nanoparticles,1
+coating,fruit preservation,2
+coating,shelf life,4
+coating,polyvinyl alcohol,1
+coating,antibiofilm,1
+coating,curcumin,1
+coating,biopolymers,1
+coating,controlled release,1
+electrospinning,nanofibers,6
+electrospinning,wound dressing,6
+electrospinning,biopolymers,1
+electrospinning,hydrogels,1
+electrospinning,controlled release,1
+electrospinning,adsorption,1
+electrospinning,gold nanoparticles,1
+electrospinning,mechanical properties,1
+electrospinning,titanium dioxide,2
+electrospinning,polyvinyl alcohol,2
+electrospinning,graphene oxide,1
+electrospinning,photocatalysis,1
+electrospinning,metal nanoparticles,1
+electrospinning,antimicrobial resistance,1
+adsorption,photocatalysis,2
+adsorption,titanium dioxide,1
+adsorption,anticancer,1
+adsorption,bacteria,1
+adsorption,controlled release,1
+copper nanoparticles,curcumin,1
+copper nanoparticles,hydrogel,2
+copper nanoparticles,shelf life,1
+copper nanoparticles,staphylococcus aureus,1
+copper nanoparticles,mechanical properties,1
+biopolymer,shelf life,1
+biopolymer,controlled release,1
+biopolymer,anticancer,1
+biopolymer,essential oil,1
+biopolymer,metal nanoparticles,1
+biopolymer,nanomedicine,1
+biopolymer,toxicity,1
+titanium dioxide,graphene oxide,1
+titanium dioxide,antioxidant activity,1
+titanium dioxide,mechanical properties,2
+titanium dioxide,biopolymers,1
+titanium dioxide,wound dressing,1
+titanium dioxide,photocatalysis,1
+copper oxide nanoparticles,anticancer activity,1
+copper oxide nanoparticles,nanomaterial,1
+copper oxide nanoparticles,hydrogel,1
+copper oxide nanoparticles,curcumin,1
+copper oxide nanoparticles,graphene oxide,1
+copper oxide nanoparticles,hydrogels,1
+hydrogel,polyvinyl alcohol,2
+hydrogel,tissue engineering,1
+hydrogel,wound dressing,1
+hydrogel,gold nanoparticles,1
+hydrogel,reactive oxygen species,1
+hydrogel,carboxymethyl chitosan,1
+gold nanoparticles,polyvinyl alcohol,1
+gold nanoparticles,hydrogels,1
+gold nanoparticles,anticancer,1
+gold nanoparticles,controlled release,1
+gold nanoparticles,carboxymethyl chitosan,2
+gold nanoparticles,anticancer activity,1
+gold nanoparticles,biofilm,1
+gold nanoparticles,encapsulation,1
+wound dressing,antimicrobial resistance,1
+wound dressing,nanofibers,2
+wound dressing,mechanical properties,1
+wound dressing,polyvinyl alcohol,2
+wound dressing,metal nanoparticles,1
+wound dressing,nanomaterial,2
+wound dressing,hydrogels,2
+wound dressing,tissue engineering,2
+anticancer,antibiofilm,2
+anticancer,curcumin,1
+anticancer,toxicity,1
+anticancer,reactive oxygen species,1
+reactive oxygen species,bacteria,2
+reactive oxygen species,oxidative stress,4
+reactive oxygen species,antimicrobial resistance,3
+reactive oxygen species,fruit preservation,1
+reactive oxygen species,nanomaterial,1
+reactive oxygen species,staphylococcus aureus,1
+reactive oxygen species,photocatalysis,1
+oxidative stress,bacteria,1
+oxidative stress,antimicrobial resistance,1
+oxidative stress,essential oil,1
+oxidative stress,antioxidant activity,1
+oxidative stress,metal nanoparticles,1
+antioxidant activity,anticancer activity,2
+antioxidant activity,food preservation,1
+antioxidant activity,fruit preservation,1
+biopolymers,nanomaterial,1
+biopolymers,shelf life,2
+biopolymers,bactericidal,1
+biopolymers,hydrogels,1
+biopolymers,staphylococcus aureus,1
+biopolymers,controlled release,2
+biopolymers,nanomedicine,1
+antimicrobial resistance,biofilm,1
+antimicrobial resistance,antibiofilm,2
+antimicrobial resistance,staphylococcus aureus,2
+antimicrobial resistance,carboxymethyl chitosan,1
+antimicrobial resistance,nanofibers,1
+controlled release,graphene oxide,1
+controlled release,food preservation,2
+controlled release,curcumin,1
+controlled release,nanomedicine,1
+controlled release,mechanical properties,1
+controlled release,toxicity,1
+biofilm,metal nanoparticles,1
+biofilm,staphylococcus aureus,1
+food preservation,hydrogels,1
+food preservation,polyvinyl alcohol,1
+food preservation,metal nanoparticles,1
+food preservation,mechanical properties,1
+curcumin,graphene oxide,1
+curcumin,fruit preservation,2
+curcumin,tissue engineering,1
+antibiofilm,encapsulation,1
+antibiofilm,nanomaterial,1
+antibiofilm,bactericidal,1
+photocatalysis,polyvinyl alcohol,1
+photocatalysis,bactericidal,3
+photocatalysis,graphene oxide,1
+fruit preservation,essential oil,1
+immobilization,bactericidal,1
+sustainable agriculture,metal nanoparticles,1
+carboxymethyl chitosan,mechanical properties,1
+carboxymethyl chitosan,nanofibers,1
+nanomedicine,bacteria,1
+nanomedicine,nanomaterial,1
+nanomedicine,toxicity,1
+nanomedicine,tissue engineering,1
+shelf life,polyvinyl alcohol,1
+shelf life,nanomaterial,1
+bactericidal,nanomaterial,1
+bactericidal,mechanical properties,2
+bactericidal,staphylococcus aureus,1
+bactericidal,graphene oxide,1
+graphene oxide,toxicity,1
+mechanical properties,hydrogels,1
+mechanical properties,polyvinyl alcohol,1
+hydrogels,polyvinyl alcohol,1
+hydrogels,tissue engineering,1
+hydrogels,nanofibers,1
+essential oil,anticancer activity,1
+essential oil,encapsulation,1
+essential oil,metal nanoparticles,1
+nanomaterial,staphylococcus aureus,1
+nanomaterial,bacteria,1
+tissue engineering,metal nanoparticles,1

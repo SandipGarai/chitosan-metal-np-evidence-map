@@ -1,0 +1,101 @@
+crop,crop_group,group,n
+Tomato,Vegetables,Fungi,16
+Tomato,Vegetables,Oomycetes,2
+Tomato,Vegetables,Bacteria,7
+Tomato,Vegetables,Viruses,0
+Tomato,Vegetables,Nematodes,2
+Potato,Vegetables,Fungi,4
+Potato,Vegetables,Oomycetes,1
+Potato,Vegetables,Bacteria,1
+Potato,Vegetables,Viruses,1
+Potato,Vegetables,Nematodes,0
+Pepper/chilli,Vegetables,Fungi,5
+Pepper/chilli,Vegetables,Oomycetes,3
+Pepper/chilli,Vegetables,Bacteria,0
+Pepper/chilli,Vegetables,Viruses,1
+Pepper/chilli,Vegetables,Nematodes,0
+Cucurbits,Vegetables,Fungi,2
+Cucurbits,Vegetables,Oomycetes,1
+Cucurbits,Vegetables,Bacteria,0
+Cucurbits,Vegetables,Viruses,1
+Cucurbits,Vegetables,Nematodes,0
+Eggplant,Vegetables,Fungi,0
+Eggplant,Vegetables,Oomycetes,0
+Eggplant,Vegetables,Bacteria,0
+Eggplant,Vegetables,Viruses,0
+Eggplant,Vegetables,Nematodes,0
+Other vegetables,Vegetables,Fungi,7
+Other vegetables,Vegetables,Oomycetes,0
+Other vegetables,Vegetables,Bacteria,1
+Other vegetables,Vegetables,Viruses,0
+Other vegetables,Vegetables,Nematodes,0
+Rice,Cereals,Fungi,10
+Rice,Cereals,Oomycetes,2
+Rice,Cereals,Bacteria,8
+Rice,Cereals,Viruses,0
+Rice,Cereals,Nematodes,0
+Wheat,Cereals,Fungi,8
+Wheat,Cereals,Oomycetes,0
+Wheat,Cereals,Bacteria,1
+Wheat,Cereals,Viruses,0
+Wheat,Cereals,Nematodes,0
+Maize,Cereals,Fungi,4
+Maize,Cereals,Oomycetes,0
+Maize,Cereals,Bacteria,0
+Maize,Cereals,Viruses,0
+Maize,Cereals,Nematodes,0
+Other cereals,Cereals,Fungi,2
+Other cereals,Cereals,Oomycetes,0
+Other cereals,Cereals,Bacteria,0
+Other cereals,Cereals,Viruses,0
+Other cereals,Cereals,Nematodes,0
+Chickpea,Legumes,Fungi,3
+Chickpea,Legumes,Oomycetes,0
+Chickpea,Legumes,Bacteria,0
+Chickpea,Legumes,Viruses,0
+Chickpea,Legumes,Nematodes,0
+Beans/soybean,Legumes,Fungi,8
+Beans/soybean,Legumes,Oomycetes,0
+Beans/soybean,Legumes,Bacteria,3
+Beans/soybean,Legumes,Viruses,1
+Beans/soybean,Legumes,Nematodes,0
+Citrus,Fruits,Fungi,7
+Citrus,Fruits,Oomycetes,0
+Citrus,Fruits,Bacteria,0
+Citrus,Fruits,Viruses,0
+Citrus,Fruits,Nematodes,0
+Strawberry,Fruits,Fungi,4
+Strawberry,Fruits,Oomycetes,0
+Strawberry,Fruits,Bacteria,0
+Strawberry,Fruits,Viruses,0
+Strawberry,Fruits,Nematodes,0
+Grape,Fruits,Fungi,0
+Grape,Fruits,Oomycetes,0
+Grape,Fruits,Bacteria,0
+Grape,Fruits,Viruses,0
+Grape,Fruits,Nematodes,0
+Apple/pear,Fruits,Fungi,2
+Apple/pear,Fruits,Oomycetes,0
+Apple/pear,Fruits,Bacteria,0
+Apple/pear,Fruits,Viruses,0
+Apple/pear,Fruits,Nematodes,0
+Mango,Fruits,Fungi,4
+Mango,Fruits,Oomycetes,0
+Mango,Fruits,Bacteria,0
+Mango,Fruits,Viruses,0
+Mango,Fruits,Nematodes,0
+Banana,Fruits,Fungi,1
+Banana,Fruits,Oomycetes,0
+Banana,Fruits,Bacteria,0
+Banana,Fruits,Viruses,0
+Banana,Fruits,Nematodes,0
+Other fruits,Fruits,Fungi,10
+Other fruits,Fruits,Oomycetes,1
+Other fruits,Fruits,Bacteria,5
+Other fruits,Fruits,Viruses,0
+Other fruits,Fruits,Nematodes,1
+Cash/industrial crops,Industrial,Fungi,9
+Cash/industrial crops,Industrial,Oomycetes,1
+Cash/industrial crops,Industrial,Bacteria,0
+Cash/industrial crops,Industrial,Viruses,0
+Cash/industrial crops,Industrial,Nematodes,1

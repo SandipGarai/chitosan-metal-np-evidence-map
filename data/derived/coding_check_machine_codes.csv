@@ -1,0 +1,61 @@
+rec_id,metals,main_metal,pathogen_groups,highest_level,synthesis,mech_direct,mech_defence,cobenefit_growth,biosafety
+M00001,Ag; Cu; Zn,Cu,Fungi,Greenhouse/pot,Not stated,False,False,False,False
+M00003,Cu,Cu,Fungi; Oomycetes,Greenhouse/pot,Not stated,True,False,False,True
+M00006,Ag,Ag,Fungi,In vitro,Not stated,True,False,False,True
+M00007,Cu,Cu,Bacteria,In vitro,Not stated,True,False,False,True
+M00011,Ni,Ni,Fungi,Greenhouse/pot,Not stated,False,False,True,False
+M00013,Ag; Cu,Cu,Fungi,In vitro,Not stated,False,False,False,False
+M00020,Ag,Ag,Fungi; Bacteria,Greenhouse/pot,Green/biogenic,False,False,True,True
+M00049,Cu,Cu,Fungi,Not clear,Not stated,False,True,True,False
+M00055,Cu; Au,Cu,Fungi,In vitro,Green/biogenic,False,False,True,False
+M00072,Cu,Cu,Fungi,Greenhouse/pot,Not stated,False,False,False,False
+M00075,Ag,Ag,Bacteria,Not clear,Green/biogenic,True,True,True,False
+M00086,Zn,Zn,Fungi,In vitro,Not stated,True,True,True,False
+M00087,Ag; Zn,Zn,Fungi,Greenhouse/pot,Not stated,False,False,False,True
+M00088,Cu,Cu,Viruses,Field,Not stated,True,True,True,False
+M00100,Cu; Zn; Fe; Mg; Mn,Cu,Fungi,Greenhouse/pot,Not stated,False,True,True,False
+M00106,Au,Au,Fungi,In vitro,Not stated,False,False,False,False
+M00117,Ag,Ag,Oomycetes,In vitro,Not stated,False,True,False,False
+M00122,Ag; Cu,Cu,Fungi,In vitro,Green/biogenic,False,False,False,False
+M00128,Ag,Ag,Fungi,Greenhouse/pot,Green/biogenic,False,True,False,False
+M00188,Cu,Cu,Fungi,Greenhouse/pot,Not stated,False,False,True,False
+M00193,Ag,Ag,Fungi,In vitro,Not stated,False,True,True,False
+M00218,Cu,Cu,Fungi,In vitro,Not stated,False,True,True,False
+M00219,Ag,Ag,Oomycetes,Not clear,Not stated,False,True,False,False
+M00295,Ag,Ag,Fungi,In vitro,Green/biogenic,False,False,False,False
+M00320,Zn,Zn,Fungi; Bacteria,Greenhouse/pot,Not stated,False,False,True,False
+M00346,Zn,Zn,Fungi,Not clear,Not stated,True,True,True,False
+M00362,Ag; Cu,Cu,,In vitro,Green/biogenic,True,False,False,False
+M00372,Ag; Cu,Ag,Oomycetes,Postharvest/detached,Green/biogenic,False,False,False,False
+M00378,Ag,Ag,Viruses,Not clear,Not stated,True,False,False,False
+M00573,Ag,Ag,Oomycetes,Greenhouse/pot,Not stated,False,False,False,False
+M00626,Cu,Cu,Fungi,Greenhouse/pot,Chemical,False,False,False,False
+M00653,Ag,Ag,Fungi,Not clear,Not stated,False,True,True,False
+M00662,Ag,Ag,Fungi,Postharvest/detached,Not stated,False,False,False,False
+M01019,Ag,Ag,Fungi,Field,Not stated,False,False,False,False
+M01027,Ti,Ti,Fungi,In vitro,Not stated,False,False,False,False
+M01047,Ag,Ag,Fungi,Field,Green/biogenic,True,False,True,False
+M01122,Cu,Cu,Fungi,Greenhouse/pot,Not stated,False,False,False,True
+M01162,Ag,Ag,Fungi; Oomycetes; Bacteria,Not clear,Not stated,True,True,True,False
+M01196,Cu,Cu,,Greenhouse/pot,Not stated,False,False,False,False
+M01213,Ag,Ag,Fungi,In vitro,Green/biogenic,False,True,False,False
+M01240,Cu,Cu,Fungi,Postharvest/detached,Chemical,True,False,True,False
+M01267,Ag,Ag,Bacteria; Nematodes,Not clear,Not stated,False,False,False,False
+M02404,Cu,Cu,Fungi,Field,Chemical,False,False,False,False
+M02536,Ag; Cu; Fe; Au; Ni,Cu,Fungi,Not clear,Green/biogenic,True,False,False,False
+M02651,Ag,Ag,Bacteria,In vitro,Not stated,False,False,False,False
+M02755,Ag; Cu,Ag,Fungi,Not clear,Not stated,False,False,False,False
+M02772,Cu,Cu,,Not clear,Green/biogenic,True,False,False,True
+M03567,Cu,Cu,Bacteria,Field,Not stated,False,False,True,False
+M04743,Fe,Fe,Fungi,Not clear,Green/biogenic,False,False,True,False
+M05664,Cu; Zn,Cu,Fungi,In vitro,Chemical,True,True,False,True
+M06855,Ag; Cu; Zn; Au,Ag,Fungi,Not clear,Green/biogenic,False,False,False,False
+M07132,Mg,Mg,Fungi,In vitro,Green/biogenic,False,False,False,True
+M08159,Fe,Fe,Bacteria,In vitro,Green/biogenic,False,True,False,True
+M08530,Zn,Zn,Fungi,In vitro,Not stated,False,False,False,False
+M08787,Ag,Ag,Fungi,Greenhouse/pot,Chemical,True,False,False,True
+M08793,Ag,Ag,Fungi,Not clear,Not stated,False,True,True,False
+M08921,Pt,Pt,Fungi,Not clear,Not stated,False,False,True,False
+M08947,Ag,Ag,Fungi,Not clear,Not stated,False,False,True,False
+M09301,Cu; Zn,Cu,Fungi,Postharvest/detached,Chemical,False,False,False,True
+S00205,Cu,Cu,Bacteria,Field,Green/biogenic,False,True,True,False

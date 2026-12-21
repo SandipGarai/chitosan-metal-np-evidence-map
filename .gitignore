@@ -1,0 +1,11 @@
+# full-pipeline working files (contain publishers' abstracts; never distribute)
+data/interim/
+# raw database exports (not redistributable)
+data/raw/*
+!data/raw/README.md
+# python
+__pycache__/
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+~$*

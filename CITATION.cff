@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Chitosan–metal nanocomposites for plant disease management: systematic evidence map and bibliometric analysis (2016–2026) – code and data"
+version: 1.0.0
+date-released: 2026-12-21
+license: MIT
+doi: 10.5281/zenodo.XXXXXXX
+repository-code: "https://github.com/ACCOUNT/chitosan-metal-np-evidence-map"
+keywords:
+  - chitosan
+  - metal nanoparticles
+  - plant pathogens
+  - systematic map
+  - bibliometrics
+  - reproducible research
+authors:
+  - family-names: Govardhan
+    given-names: Oddem
+    email: govardhan0301@gmail.com
+    affiliation: "ICAR–Indian Institute of Agricultural Biotechnology, Ranchi 834003, Jharkhand, India; ICAR–Indian Agricultural Research Institute, New Delhi 110012, India"
+    orcid: "https://orcid.org/0009-0001-3653-0930"
+  - family-names: Garai
+    given-names: Sandip
+    email: sandipnicksandy@gmail.com
+    affiliation: "ICAR–Indian Institute of Agricultural Biotechnology, Ranchi 834003, Jharkhand, India"
+  - family-names: "H. N."
+    given-names: Namrata
+    email: namrathahn29@gmail.com
+    affiliation: "Academy of Scientific and Innovative Research (AcSIR), Ghaziabad 201002, India; Plant Cell Biotechnology, CSIR–Central Food Technological Research Institute, Mysore 570020, Karnataka, India"
+  - family-names: Soren
+    given-names: Khela Ram
+    email: sorenars@gmail.com
+    affiliation: "ICAR–Indian Institute of Agricultural Biotechnology, Ranchi 834003, Jharkhand, India"
+  - family-names: Gautam
+    given-names: Sneh
+    email: snehgautam.bmb@gbpuat.ac.in
+    affiliation: "Department of Molecular Biology & Genetic Engineering, CBSH, G. B. Pant University of Agriculture & Technology, Pantnagar 263145, Uttarakhand, India"
+  - family-names: Manik
+    given-names: Suryakant
+    email: suryamanikiiab11@gmail.com
+    affiliation: "ICAR–Indian Institute of Agricultural Biotechnology, Ranchi 834003, Jharkhand, India"
+  - family-names: Dhanik
+    given-names: Abhay
+    email: abhaydhanik@iisc.ac.in
+    affiliation: "Indian Institute of Science, Bengaluru, Karnataka, India"

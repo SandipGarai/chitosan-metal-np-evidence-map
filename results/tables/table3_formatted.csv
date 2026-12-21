@@ -1,0 +1,8 @@
+Term,Odds ratio (95% CI),p
+"Intercept (Ag, fungi, year 2021)",0.57 (0.31 to 1.05),0.071
+Metal: Cu vs Ag,1.67 (0.80 to 3.47),0.169
+Metal: Zn vs Ag,0.75 (0.27 to 2.09),0.581
+Metal: other vs Ag,0.73 (0.27 to 1.94),0.526
+Pathogen: bacteria vs fungi,2.11 (0.75 to 5.94),0.155
+Pathogen: other/not stated vs fungi,1.05 (0.52 to 2.10),0.892
+Publication year (per year),0.95 (0.84 to 1.06),0.358

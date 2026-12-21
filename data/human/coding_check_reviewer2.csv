@@ -1,0 +1,41 @@
+item_no,rec_id,Q1 Relevant?,Q2 Main metal,Q3 Second metal,Q4 Pathogen group,Q5 Pathogen name(s),Q6 Crop(s),Q7 Highest test level,Q8 How was it made?,Q9 Direct action on pathogen described?,Q10 Plant defence response described?,Q11 Growth or yield benefit?,Q12 Safety/toxicity tested?
+1,M00086,Yes,Zinc,,Fungi,Sclerotium rolfsii,,In vitro only,Not stated,Yes,No,No,No
+2,M00653,Yes,Silver,,Fungi, Fusarium Wilt,Cumin,In-vivo,Not stated,No,Yes,No,No
+3,M01196,No,,,,,,,,,,,
+4,M01240,Yes,Copper,,Fungi,Rhizopus stolonifer,,In vitro only,Chemical,Yes,No,No,No
+5,M00007,Yes,Copper,,Bacteria,Pseudomonas savastanoi pv. glycinea and Curtobacterium flaccumfaciens pv. flaccumfaciens,Soyabean,Greenhouse/pot,Not stated,Yes,No,No,Yes
+6,M08793,No,,,,,,,,,,,
+7,M02404,Yes,Copper,,Fungi,Fusarium verticillioids,Maize,Greenhouse/pot and Field,"Chemical, Ion gelation",No,No,No,No
+8,M00072,Yes,Copper,,Fungi,Fusarium wilt  f. sp. lycopersici,Tomato,Greenhouse/pot,Not stated,No,No,No,No
+9,M00372,No,,,,,,,,,,,
+10,M00106,Yes,Gold,,Fungi,Fusarium oxysporum,Tomato,In vitro only,Not stated,No,No,No,No
+11,M00013,Yes,Copper,,Fungi,Sclerotium rolfsii ( S. rolfsii ) and Rhizoctonia solani ( R. solani ) ,,In vitro only,"Chemical, metal-vapor synthesis (MVS)",Yes,No,No,No
+12,M00346,Yes,Zinc,,Fungi,Akternaria solani,Vicia faba,Greenhouse/pot,Chemical,No,Yes,Yes,No
+13,M00003,Yes,Copper,,More than one group,Rhizoctonia solani and Pythium aphanidermatum,"Chilli, Cowpea, Tomato",Greenhouse/pot,Not stated,Yes,No,Yes,Yes
+14,M07132,No,,,,,,,,,,,
+15,M00006,Yes,Silver,,Fungi,Fusarium oxysporum species,,In vitro only,Not stated,Yes,No,No,No
+16,M00128,Yes,Silver,,Fungi,Botrytis squamosa,Onion,Greenhouse/pot,"Chemical, ion gelation for chitosan based NPs",Yes,Yes,No,No
+17,M01213,Yes,Silver,Iron,Fungi," Fusarium oxysporum , F. solani, F. subglutinans, Rhizoctonia solani",,In vitro only,Green/biological,Yes,No,No,No
+18,M00011,Yes,Nickel,,Fungi,Pyricularia oryzae,Rice,Greenhouse/pot,Not stated,Yes,No,Yes,No
+19,M09301,Yes,Zinc,Copper,Fungi,Rhizopus sp.,Tomato,Postharvest/detached,Chemical,Yes,No,No,Yes
+20,M08921,No,,,,,,,,,,,
+21,M08787,No,,,,,,,,,,,
+22,M00055,No,,,,,,,,,,,
+23,M02772,No,,,,,,,,,,,
+24,S00205,No,,,,,,,,,,,
+25,M02651,Yes,Silver,Silver,Bacteria,Xanthomonas oryzae pv. oryzae ,Rice,In vitro only,Chemical,No,No,No,No
+26,M08947,Yes,Silver,,Fungi,Puccinia graminis,Wheat,Field,Not stated,No,Yes,No,No
+27,M00117,No,,,,,,,,,,,
+28,M00362,No,,,,,,,,,,,
+29,M00219,Yes,Silver,,Oomycetes,Phytophthora infestans,Potato,Not clear,Not stated,No,Yes,Yes,No
+30,M00218,Yes,Copper,,Fungi,Sclerotium rolfsii and Cercospora longipes,sugarbeet and sugarcane,Not clear,"Chemical, microwave assisted",Yes,Yes,Yes,No
+31,M01047,No,,,,,,,,,,,
+32,M01162,No,,,,,,,,,,,
+33,M01019,No,,,,,,,,,,,
+34,M00188,Yes,Copper,,,stem and leaf rust,wheat,Field,Not stated,No,No,No,No
+35,M00295,No,,,,,,,,,,,
+36,M00020,Yes,Silver,,More than one group,"Pseudomonas syringae, Erwinia chrysanthemi, and Xanthomonas campestris . Sclerotium rolfsii, Rhizoctonia solani, Alternaria alternata, and Alternaria brassicicola ",Tomato,Greenhouse/pot,Green/biological,Yes,No,Yes,Yes
+37,M00573,No,,,,,,,,,,,
+38,M00378,Yes,Silver,,Viruses,potato virus Y,Potato,Not clear,Not stated,No,Yes,Yes,No
+39,M00087,No,,,,,,,,,,,
+40,M05664,Yes,Zinc and copper separate,,Fungi,Fusarium solani (F. solani) and Alternaria solani (A. solani),,In vitro only,Not stated,Yes,No,No,No

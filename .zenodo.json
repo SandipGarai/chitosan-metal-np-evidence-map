@@ -1,0 +1,49 @@
+{
+  "title": "Chitosan–metal nanocomposites for plant disease management: systematic evidence map and bibliometric analysis (2016–2026) – code and data",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Govardhan, Oddem",
+      "affiliation": "ICAR–Indian Institute of Agricultural Biotechnology, Ranchi; ICAR–Indian Agricultural Research Institute, New Delhi",
+      "orcid": "0009-0001-3653-0930"
+    },
+    {
+      "name": "Garai, Sandip",
+      "affiliation": "ICAR–Indian Institute of Agricultural Biotechnology, Ranchi"
+    },
+    {
+      "name": "H. N., Namrata",
+      "affiliation": "Academy of Scientific and Innovative Research (AcSIR), Ghaziabad; CSIR–Central Food Technological Research Institute, Mysore"
+    },
+    {
+      "name": "Soren, Khela Ram",
+      "affiliation": "ICAR–Indian Institute of Agricultural Biotechnology, Ranchi"
+    },
+    {
+      "name": "Gautam, Sneh",
+      "affiliation": "G. B. Pant University of Agriculture & Technology, Pantnagar"
+    },
+    {
+      "name": "Manik, Suryakant",
+      "affiliation": "ICAR–Indian Institute of Agricultural Biotechnology, Ranchi"
+    },
+    {
+      "name": "Dhanik, Abhay",
+      "affiliation": "Indian Institute of Science, Bengaluru"
+    }
+  ],
+  "description": "Code and data for a systematic evidence map and bibliometric analysis of chitosan–metal and chitosan–metal-oxide nanomaterials tested against plant pathogens (2016–2026). Includes all human screening, coding and full-text decisions, the coded dataset of 176 included studies, abstract-free bibliographic metadata of 11,248 screened records, and Python code that reproduces every number, table and figure of the article. Code: MIT licence; data: CC BY 4.0.",
+  "keywords": [
+    "chitosan",
+    "metal nanoparticles",
+    "metal oxide nanoparticles",
+    "plant pathogens",
+    "nanopesticides",
+    "systematic map",
+    "bibliometrics",
+    "reproducible research"
+  ],
+  "access_right": "open"
+}
