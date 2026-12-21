@@ -1,11 +1,13 @@
 # Chitosan–metal nanocomposites for plant disease management: systematic evidence map and bibliometric analysis (2016–2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25481589.svg)](https://doi.org/10.5281/zenodo.25481589)
+
 Code and data for the article *"Chitosan–metal nanocomposites for plant disease management: a systematic
 evidence map and bibliometric analysis (2016–2026)"*.
 
 **Authors:** Oddem Govardhan† ([ORCID](https://orcid.org/0009-0001-3653-0930)), Sandip Garai†\* ([ORCID](https://orcid.org/0000-0002-8721-3361)), Namrata H. N., Khela Ram Soren\*, Sneh Gautam, Suryakant Manik, Abhay Dhanik  
 † equal contribution · \* corresponding authors  
-**Archive:** Zenodo, https://doi.org/10.5281/zenodo.XXXXXXX (code and data, one DOI) · **Licences:** code MIT, data CC BY 4.0
+**Archive:** Zenodo, https://doi.org/10.5281/zenodo.25481589 (code and data, one DOI) · **Licences:** code MIT, data CC BY 4.0
 
 ## What is here
 
@@ -102,7 +104,7 @@ scikit-learn, Matplotlib, NetworkX, openpyxl). No GPU required.
 
 ## Citation
 
-Please cite the article and this archive (`CITATION.cff`; Zenodo DOI 10.5281/zenodo.XXXXXXX).
+Please cite the article and this archive (`CITATION.cff`; Zenodo DOI 10.5281/zenodo.25481589).
 
 ## Contact
 
