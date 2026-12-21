@@ -11,7 +11,8 @@
     },
     {
       "name": "Garai, Sandip",
-      "affiliation": "ICAR–Indian Institute of Agricultural Biotechnology, Ranchi"
+      "affiliation": "ICAR–Indian Institute of Agricultural Biotechnology, Ranchi",
+      "orcid": "0000-0002-8721-3361"
     },
     {
       "name": "H. N., Namrata",
@@ -45,5 +46,6 @@
     "bibliometrics",
     "reproducible research"
   ],
-  "access_right": "open"
+  "access_right": "open",
+  "notes": "Oddem Govardhan and Sandip Garai contributed equally. Corresponding authors: Sandip Garai (sandipnicksandy@gmail.com) and Khela Ram Soren (sorenars@gmail.com)."
 }

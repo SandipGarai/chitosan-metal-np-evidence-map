@@ -3,7 +3,8 @@
 Code and data for the article *"Chitosan–metal nanocomposites for plant disease management: a systematic
 evidence map and bibliometric analysis (2016–2026)"*.
 
-**Authors:** Oddem Govardhan, Sandip Garai, Namrata H. N., Khela Ram Soren, Sneh Gautam, Suryakant Manik, Abhay Dhanik
+**Authors:** Oddem Govardhan† ([ORCID](https://orcid.org/0009-0001-3653-0930)), Sandip Garai†\* ([ORCID](https://orcid.org/0000-0002-8721-3361)), Namrata H. N., Khela Ram Soren\*, Sneh Gautam, Suryakant Manik, Abhay Dhanik  
+† equal contribution · \* corresponding authors  
 **Archive:** Zenodo, https://doi.org/10.5281/zenodo.XXXXXXX (code and data, one DOI) · **Licences:** code MIT, data CC BY 4.0
 
 ## What is here
@@ -105,5 +106,5 @@ Please cite the article and this archive (`CITATION.cff`; Zenodo DOI 10.5281/zen
 
 ## Contact
 
-Oddem Govardhan (govardhan0301@gmail.com) · Sandip Garai (sandipnicksandy@gmail.com)
+Corresponding authors: Sandip Garai (sandipnicksandy@gmail.com) · Khela Ram Soren (sorenars@gmail.com)
 ICAR–Indian Institute of Agricultural Biotechnology, Ranchi 834003, Jharkhand, India
