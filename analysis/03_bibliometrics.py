@@ -10,13 +10,13 @@ import numpy as np
 import pandas as pd
 import networkx as nx
 from cmnp import config as C
-from cmnp.biblio import keyword_lists, cooccurrence_network, bradford
+from cmnp.biblio import keyword_lists, merge_variants, cooccurrence_network, bradford
 from cmnp.stats import log_odds_dirichlet
 from cmnp.values import put
 
 corpus = pd.read_csv(C.RECORDS, low_memory=False)
 core = corpus.loc[corpus.in_scopus_web & corpus.year.between(C.YEAR_MIN, C.YEAR_MAX)].copy()
-core["kw"] = keyword_lists(core.author_keywords)
+core["kw"] = merge_variants(keyword_lists(core.author_keywords))
 has_kw = core.kw.str.len() > 0
 put("n_core_with_kw", int(has_kw.sum()))
 put("pct_core_reviews", 100 * (core.scopus_doc_type.fillna("").str.lower() == "review").mean(), "{:.1f}")

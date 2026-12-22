@@ -54,6 +54,29 @@ def keyword_lists(series):
     return out
 
 
+def merge_variants(kw_lists):
+    """Corpus-level merging of keyword variants that differ only in number
+    (hydrogel/hydrogels, nanomaterial/nanomaterials) or by a trailing 'activity'
+    (antioxidant/antioxidant activity). Each group is mapped to its most frequent
+    form (ties: the shorter form), so the rule needs no manual list."""
+    freq = Counter(k for L in kw_lists for k in L)
+    def stem(k):
+        k = re.sub(r" (activity|activities)$", "", k)
+        if k.endswith("ies") and len(k) > 4:
+            return k[:-3] + "y"
+        if k.endswith("s") and not k.endswith(("ss", "us", "is", "ics")) and len(k) > 4:
+            return k[:-1]
+        return k
+    groups = {}
+    for k in freq:
+        groups.setdefault(stem(k), []).append(k)
+    canon = {}
+    for members in groups.values():
+        best = sorted(members, key=lambda m: (-freq[m], len(m), m))[0]
+        for m in members:
+            canon[m] = best
+    return [sorted({canon[k] for k in L}) for L in kw_lists]
+
 def cooccurrence_network(kw_lists, top_n=60, min_freq=8, seed=2026):
     freq = Counter(k for L in kw_lists for k in L)
     keep = [k for k, v in freq.most_common() if v >= min_freq][:top_n]
