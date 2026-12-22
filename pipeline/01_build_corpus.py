@@ -1,7 +1,7 @@
 # %% [markdown]
 # # 01 Build the record corpus
 # Merges the de-duplicated multi-database file (Merged_final.xlsx) with the two
-# full Scopus web exports (Q1 = master string, Q2 = general wording).
+# full Scopus web exports (Q1 = plant-pathogen query, Q2 = toxicity and biosafety query; Table S1).
 # Needs the raw exports in data/raw (not distributed; see data/raw/README.md).
 # Output: data/interim/corpus.csv  (one row per unique record; contains abstracts, not distributed)
 
